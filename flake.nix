@@ -15,6 +15,7 @@
       devShells.${system}.default = pkgs.mkShell {
         packages = with pkgs; [
           # packages here remember to run 'direnv allow' to make it work
+          taplo
           cargo
           rustc
           rustfmt
